@@ -1,16 +1,14 @@
-## Hi there 👋
+# Farman Sono
 
-<!--
-**farmansono/farmansono** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI automation builder (n8n) · Video editor · Content writer · Website designer
 
-Here are some ideas to get you started:
+I build practical automations for small businesses — chatbots, lead and booking workflows, and follow-up systems — and I write and edit content remotely from Pakistan.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured project
+
+- [Rent-a-Car Lead + Booking Automation](https://github.com/farmansono/n8n-rentacar-booking-automation) — an n8n workflow that replies to enquiries instantly, saves bookings and alerts the owner. Built and tested end to end.
+
+## Contact
+
+- LinkedIn: https://www.linkedin.com/in/farman-sono-a5b02287/
+- Email: farmansono7@gmail.com
